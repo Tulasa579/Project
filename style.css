@@ -1,0 +1,856 @@
+.text h1{
+    margin-left: 40px;
+    margin-bottom: 5px;
+    color: orange;
+    display: inline-block;
+}
+/* * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      
+    } */
+
+    /* body {
+      background: #fff;
+      color: #333;
+    } */
+
+    /* Header
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      border-bottom: 1px solid #ddd;
+    } */
+
+    /* header h1 {
+      color: #f1641e;
+      font-size: 24px;
+      font-weight: bold;
+    } */
+
+    .search-bar {
+      flex: 1;
+      margin: 0 20px;
+      width: 950px;
+      margin-top: -40px;
+      margin-left: 150px;
+    }
+
+    .search-bar input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #000000;
+      border-radius: 20px;
+    }
+
+/* *{
+    text-decoration: none;
+}
+.navbar{
+    margin-top: -10px;
+    height: 600px;
+    width: -200px;
+} */
+/* .navdiv{
+display: flex; align-items: center; justify-content: space-between; padding: 10px;
+margin-left: 50px;
+} */
+
+.icon{
+    margin-left: 1080px;
+    margin-top: -25px;
+}
+
+.Q{
+    margin-left: 1150px;
+    margin-top: -30px;
+}
+
+.R{
+    margin-left: 1250px;
+    margin-top: -30px;
+}
+
+
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: black;
+}
+
+.A{
+    margin-top: 30px;
+}
+
+.B{
+    margin-left: 150px;
+    margin-top: -35px;
+}
+
+.C{
+    margin-left: 300px;
+    margin-top: -35px;    
+}
+
+.D{
+    margin-left: 450px;
+    margin-top: -35px;
+}
+
+.E{
+    margin-left: 570px;
+    margin-top: -35px;
+}
+
+.F{
+    margin-left: 720px;
+    margin-top: -35px;
+}
+
+.G{
+    margin-left: 880px;
+    margin-top: -37px;
+}
+
+.H{
+    margin-left: 1000px;
+    margin-top: -37px;
+}
+
+.I{
+    margin-left: 1100px;
+    margin-top: -35px;
+}
+
+.J h2{
+    margin-left: 40px;
+}
+
+.K{
+    margin-left: 40px;
+}
+
+.container{
+    background-color: rgb(224, 191, 197);
+    height: 100px;
+}
+
+.L{
+    margin-left: 40px;
+}
+
+.L p{
+    margin-top: -10px;
+}
+
+.card0{
+    width: 200px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    margin-left: 40px;
+}
+
+.card1{
+    width: 200px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    margin-left: 250px;
+    margin-top: -253px;
+}
+
+.card2{
+    width: 200px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    margin-left: 470px;
+    margin-top: -255px;
+}
+
+.card3{
+    width: 200px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    margin-left: 690px;
+    margin-top: -255px;
+}
+
+.card4{
+    width: 200px;
+    height: 250px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    margin-left: 900px;
+    margin-top: -255px;
+
+}
+
+.card5{
+    width: 200px;
+    height: 255px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    margin-left: 1110px;
+    margin-top: -255px;
+
+}
+
+.M h1{
+    margin-left: 40px;
+    margin-top: 30px;
+}
+
+.N input {
+    margin-left: 40px;
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 20px;
+    display:inline-block ;
+    }
+
+.O input {
+    margin-left: 400px;
+    margin-top: -500px;
+    width: 100px;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 20px;
+    display: inline-block;
+    }
+
+.P input {
+    margin-left: 1100px;
+    margin-top: -600px;
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 20px;
+    }  
+    
+/* body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      padding: 30px;
+    } */
+
+    .card {
+        margin-left: 40px;
+      width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .free-shipping {
+      font-size: 13px;
+      color: rgb(24, 26, 24);
+      font-weight: bold;
+      margin-left: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .bestseller {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: bold;
+      background: pink;
+      color: #000;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }    
+
+    .cardA {
+      margin-left: 360px;
+      margin-top: -455px;
+      height: 457px;
+      width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .free-shipping {
+      font-size: 13px;
+      color: rgb(24, 26, 24);
+      font-weight: bold;
+      margin-left: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .cardB {
+      margin-left: 680px;
+      margin-top: -455px;
+      height: 457px;
+      width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .free-shipping {
+      font-size: 13px;
+      color: rgb(24, 26, 24);
+      font-weight: bold;
+      margin-left: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+
+    .cardC {
+      margin-left: 1000px;
+      margin-top: -455px;
+      height: 457px;
+      width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .cardD {
+      margin-left: 40px;
+      margin-top: 20px;
+      width: 300px;
+      height: 450px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .free-shipping {
+      font-size: 13px;
+      color: rgb(24, 26, 24);
+      font-weight: bold;
+      margin-left: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .bestseller {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: bold;
+      background: pink;
+      color: #000;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }  
+    
+    .cardE {
+        margin-left: 360px;
+        margin-top: -451px;
+        height: 450px;
+      width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .free-shipping {
+      font-size: 13px;
+      color: rgb(24, 26, 24);
+      font-weight: bold;
+      margin-left: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .bestseller {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: bold;
+      background: pink;
+      color: #000;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }    
+
+
+    .cardF {
+        margin-left: 680px;
+        margin-top: -451px;
+        height: 450px;
+      width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .free-shipping {
+      font-size: 13px;
+      color: rgb(24, 26, 24);
+      font-weight: bold;
+      margin-left: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .bestseller {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: bold;
+      background: pink;
+      color: #000;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }   
+    
+    
+    .cardG {
+      margin-left: 1000px;
+      margin-top: -450px;
+      width: 300px;
+      height: 450px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .stars {
+      color: #f4b400;
+      margin-right: 6px;
+    }
+
+    .star-seller {
+      background: #f3e8ff;
+      color: #9333ea;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .free-shipping {
+      font-size: 13px;
+      color: rgb(24, 26, 24);
+      font-weight: bold;
+      margin-left: 6px;
+    }
+
+    .seller {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .bestseller {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: bold;
+      background: pink;
+      color: #000;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }  
